@@ -1,0 +1,47 @@
+examples:
+  - id: account-review
+    title:
+      zh: 账号数据复盘
+      en: Account Performance Review
+    description:
+      zh: 抓取账号近 7 天趋势和逐篇笔记指标并给出结论
+      en: Pull the last 7 days of account trends and per-note metrics, then summarize findings
+    prompt:
+      zh: |-
+        请帮我复盘一下小红书账号数据：抓取最近 7 天的账号趋势和最近笔记的逐篇指标，生成报告，并告诉我封面点击率、互动率最高的笔记分别是什么，问题主要卡在哪里。
+      en: |-
+        Please review my Xiaohongshu account data: pull the last 7 days of account trends and per-note metrics, generate a report, and tell me which notes have the highest cover CTR and engagement, and where the main bottleneck is.
+  - id: compare-notes
+    title:
+      zh: 对比两篇笔记
+      en: Compare Two Notes
+    description:
+      zh: 对比指定两篇笔记的曝光、阅读、互动，分析差距原因
+      en: Compare impressions, reads, and engagement of two notes and explain the gap
+    prompt:
+      zh: |-
+        请对比这两篇小红书笔记的表现：
+
+        笔记 A：{{标题或链接}}
+        笔记 B：{{标题或链接}}
+
+        重点比较曝光、阅读、封面点击率、互动率，并分析差距的可能原因。
+      en: |-
+        Please compare the performance of these two Xiaohongshu notes:
+
+        Note A: {{title or link}}
+        Note B: {{title or link}}
+
+        Focus on impressions, reads, cover CTR, and engagement rate, and explain the likely reasons for the gap.
+  - id: export-csv
+    title:
+      zh: 导出笔记数据表
+      en: Export Note Metrics CSV
+    description:
+      zh: 导出全部笔记的指标表用于自行分析
+      en: Export all note metrics to CSV for further analysis
+    prompt:
+      zh: |-
+        请把小红书的笔记历史数据抓下来，导出成 CSV（包含标题、发布时间、曝光、阅读、封面点击率、点赞、收藏、评论、平均观看时长），放到桌面。
+      en: |-
+        Please scrape my Xiaohongshu note history and export a CSV (title, publish time, impressions, reads, cover CTR, likes, collects, comments, average watch time) to the Desktop.

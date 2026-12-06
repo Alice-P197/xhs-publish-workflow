@@ -1,0 +1,53 @@
+examples:
+  - id: publish-video
+    title:
+      zh: 发布视频到小红书
+      en: Publish a Video to Xiaohongshu
+    description:
+      zh: 上传本地视频并完成标题、正文、话题、封面与原创声明，发布前人工确认
+      en: Upload a local video with title, body, topics, cover, and original declaration, with human confirmation before publishing
+    prompt:
+      zh: |-
+        请把这条视频发布到小红书：
+
+        视频文件：{{视频路径}}
+        封面图片：{{封面路径}}
+        标题：{{标题}}
+        正文文件：{{正文 txt 路径}}
+
+        话题使用：示例话题, 标签
+        请开启原创声明；填写完成后停下来给我看预览，我确认后再发布。
+      en: |-
+        Please publish this video to Xiaohongshu:
+
+        Video file: {{video path}}
+        Cover image: {{cover path}}
+        Title: {{title}}
+        Body file: {{body txt path}}
+
+        Topics: example-topic, tag
+        Enable the original-content declaration. Stop and show me a preview before publishing.
+  - id: check-login
+    title:
+      zh: 检查小红书登录态
+      en: Check Xiaohongshu Login
+    description:
+      zh: 无头检查持久化登录是否仍然有效，失效时再扫码
+      en: Check whether the persisted login is still valid without opening a window
+    prompt:
+      zh: |-
+        请检查我的小红书创作平台登录态是否有效。如果有效就直接告诉我；如果失效，打开登录窗口让我扫码，然后保存登录态。
+      en: |-
+        Please check whether my Xiaohongshu creator-platform login is still valid. If it is, just tell me; if not, open the login window for a QR scan and persist the session.
+  - id: fix-publish-failure
+    title:
+      zh: 排查发布卡住
+      en: Fix a Stuck Publish
+    description:
+      zh: 发布在话题、封面上传或原创声明处卡住时逐项排查
+      en: Diagnose publishing when it gets stuck at topics, cover upload, or the original declaration
+    prompt:
+      zh: |-
+        小红书发布卡住了：{{卡住的现象，例如「话题没有变成话题标签」「封面弹窗关不掉」「原创声明按钮是灰的」}}。请按技能里的平台机制逐项排查并修复，修好后继续发布流程，不要自动点发布。
+      en: |-
+        Xiaohongshu publishing is stuck: {{what happens, e.g. "topics stay as plain text", "cover dialog won't close", "original-declaration button is greyed out"}}. Diagnose it using the platform mechanics in the skill, fix it, and continue up to the pre-publish confirmation without clicking publish.
